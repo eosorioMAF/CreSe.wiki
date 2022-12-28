@@ -3,3 +3,4 @@
 ### [3. Flujo crédito Amicar en OMNIA](https://github.com/eosorioMAF/CreSe/wiki/03_Flujo-cr%C3%A9dito-Amicar-en-OMNIA)
 ### [4. Flujo crédito Tanner en OMNIA](https://github.com/eosorioMAF/CreSe/wiki/04_Flujo-cr%C3%A9dito-Tanner-en-OMNIA)
 ### [5. Me aparece la etapa REGULARIZAR CRÉDITO para mi solicitud ¿Qué hago?](https://github.com/eosorioMAF/CreSe/wiki/Regularizar-Cr%C3%A9dito)
+### [Mi solicitud se encuentra en la etapa "Revisión de Rechazada"](https://github.com/eosorioMAF/CreSe/wiki/Mi-solicitud-esta-en-la-etapa-%22Revisi%C3%B3n-de-Rechazada%22)
