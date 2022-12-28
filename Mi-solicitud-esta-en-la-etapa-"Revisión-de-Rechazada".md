@@ -11,6 +11,6 @@ Significa que ánalisis rechazo tu solicitud, donde tienes 2 acciones a ejecutar
 Si se selecciona la opción APELAR significa que la solicitud es enviada a comité para su validación interna
 
 ## **2. CAMBIAR INFORMACIÓN**
-Si se selecciona la opción CAMBIAR INFORMACIÓN, significa que la solicitud vuelve a la etapa COMPLETAR INFORMACIÓN (C) para de esta forma poder modificar los datos ingresados.
+Si se selecciona la opción **CAMBIAR INFORMACIÓN**, significa que la solicitud vuelve a la etapa **COMPLETAR INFORMACIÓN (C)** para de esta forma poder modificar los datos ingresados.
 
 # [VOLVER](https://github.com/eosorioMAF/CreSe/wiki/Proyecto-CreSe-(OMNIA))
