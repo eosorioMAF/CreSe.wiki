@@ -18,6 +18,9 @@ Para enrolar a un cliente se debe:
 
 Una vez realizado los pasos anteriores, el cliente ya estará enrolado y listo para poder firmar a través de ESIGN
 
+![image](https://user-images.githubusercontent.com/89033316/209859587-88957733-f949-4ef8-b232-756d7268e914.png)
+
+
 # [VOLVER](https://github.com/eosorioMAF/CreSe/wiki/Proyecto-CreSe-(OMNIA))
 
 
