@@ -8,9 +8,9 @@ Donde:
 
 **2.- ** Etapa “Completar Información” complementar con los datos del cliente, IMPORTANTE que se debe ingresar los datos correctos del usuario.
 
-**3.- ** Si el motor Experian no aprueba la solicitud se va a Preaprobación manual (área de análisis).
+**3.-** Si el motor Experian no aprueba la solicitud se va a Preaprobación manual (área de análisis).
 
-**4a .-** En etapa “Completar Documentos Originación” deben cargar los documentos relacionados al cliente (Ultima Liquidación, AFP, CI, Domicilio.
+**4a.-** En etapa “Completar Documentos Originación” deben cargar los documentos relacionados al cliente (Ultima Liquidación, AFP, CI, Domicilio.
 
 **4b.-** Se generan los documentos formales que el cliente va a firmar (EN ESTA ETAPA EL CLIENTE AUN NO FIRMA).
 
@@ -20,7 +20,7 @@ Donde:
 
 **7.-** La etapa “Verificar Documentos Formalización” se genera siempre y cuando se haya finalizado las etapas correspondiente al punto N°5 y N°6. esta etapa corresponde a garantía
 
-**8.- **Etapa “Subir Factura” se debe cargar la factura, nota de crédito, etc.
+**8.-** Etapa “Subir Factura” se debe cargar la factura, nota de crédito, etc.
 
 **9.-** Etapa “Verificar Factura e Inscripción del Vehículo” la valida el área de garantía
 
