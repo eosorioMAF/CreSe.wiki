@@ -6,7 +6,7 @@ Donde:
 
 **1.-** Etapa de Simulación donde se presentan las distintas ofertas.
 
-**2.- ** Etapa “Completar Información” complementar con los datos del cliente, IMPORTANTE que se debe ingresar los datos correctos del usuario.
+**2.-** Etapa “Completar Información” complementar con los datos del cliente, IMPORTANTE que se debe ingresar los datos correctos del usuario.
 
 **3.-** Si el motor Experian no aprueba la solicitud se va a Preaprobación manual (área de análisis).
 
