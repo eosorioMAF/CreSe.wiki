@@ -7,5 +7,5 @@
 ### [7.- Mi solicitud se encuentra en la etapa "**Regularizar Documentos Formalización**"](https://github.com/eosorioMAF/CreSe/wiki/Mi-solicitud-se-encuentra-en-la-etapa-%22Regularizar-documentos-Formalizaci%C3%B3n%22)
 ### [8.- ¿Cómo puedo enrolar a un cliente?](https://github.com/eosorioMAF/CreSe/wiki/Enrolar-a-Cliente-para-firmar-por-Esign)
 ### [9.- Firmar documentos por Esign (Huella Dactilar)](https://github.com/eosorioMAF/CreSe/wiki/9.--Firmar-documentos-por-Esign-(Huella-Dactilar))
-### [10.- Firmar documentos por MOBISIGNER (Correo Electrónico)](https://github.com/eosorioMAF/CreSe/wiki/Firmar-documentos-por-Mobisigner-(Correo-Electr%C3%B3nico))
+### [10.- Firmar documentos por MOBISIGNER (Correo Electrónico)](https://github.com/eosorioMAF/CreSe/wiki/10.--Firmar-documentos-por-Mobisigner-(Correo-Electr%C3%B3nico))
 ### [11.- Firmar documentos de forma Física](https://github.com/eosorioMAF/CreSe/wiki/11.---Firmar-Documentos-de-Forma-F%C3%8DSICA)
