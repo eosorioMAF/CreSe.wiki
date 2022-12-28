@@ -14,6 +14,8 @@ Donde:
 
 **4b.-** Se generan los documentos formales que el cliente va a firmar (EN ESTA ETAPA EL CLIENTE AUN NO FIRMA).
 
+5a.- Si el área de analisis encuentra observaciones en la información ingresada en la etapa "Completar Documentos Originación", rechazarán la solicitud, esto genera la etapa "Regularizar Crédito" donde se puede "Apelar" o "Cambiar Información".
+
 **5.-** Análisis valida la información que ustedes ingresaron. Si la información no es correcta la solicitud será devuelta a ustedes a la etapa “Regularizar”.
 
 **6.-** El cliente puede firmar los documentos, si desean firmar por Esign es necesario enrolar al cliente en la etapa “Completar Información” para enrolar es necesaria la cedula del cliente. De lo contrario se puede firmar de forma FISICA o con MOBISIGNER.
