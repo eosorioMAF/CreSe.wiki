@@ -1,13 +1,13 @@
-## **¿Que necesito previamente para realizar firma mediante Esign?**
--Enrolar al cliente en la etapa "Completar Información". Si no sabes como enrolar al cliente, visita tienes dudas con el flujo visita [enrolamiento](https://github.com/eosorioMAF/CreSe/wiki/Enrolar-a-Cliente-para-firmar-por-Esign)
+## **¿Qué necesito previamente para realizar firma mediante Esign?**
+-Enrolar al cliente en la etapa "Completar Información". Si no sabes cómo enrolar al cliente, visita tienes dudas con el flujo visita [enrolamiento](https://github.com/eosorioMAF/CreSe/wiki/Enrolar-a-Cliente-para-firmar-por-Esign)
 
 
-## **Ya tengo al cliente enrolado ¿como firmo?**
+## **Ya tengo al cliente enrolado ¿cómo firmo?**
 1. Para poder firmar los documentos, la solicitud se debe encontrar en la etapa "Firmar Documentos Formalización"
 
 ![image](https://user-images.githubusercontent.com/89033316/209857028-c0450171-b41a-44d9-95f2-1904ca946614.png)
 
-2. Ingresar en la etapa y seleccionar la pastaña "**Firmar Documentos**"
+2. Ingresar en la etapa y seleccionar la pestaña "**Firmar Documentos**"
 ![image](https://user-images.githubusercontent.com/89033316/209857150-3f788e5b-c5fe-499b-a853-b9a7205935f3.png)
 
 3. En la sección "Firma de Documentos":
@@ -20,7 +20,7 @@
 
 4. Presionar botón **Firmar Documentos** se despliega la aplicación ESIGN
  
-5. Realizado la firma de documentos se debe presionar el botón **Ratificación de Seguros** nuevamente se desplegara la aplicación de Esign
+5. Realizado la firma de documentos se debe presionar el botón **Ratificación de Seguros** nuevamente se desplegará la aplicación de Esign
 
 6. Seleccionar la acción **ENVIAR** y presionar botón ejecutar
 
