@@ -4,7 +4,7 @@ Para enrolar a un cliente se debe:
 
 ![image](https://user-images.githubusercontent.com/89033316/209858775-afed42bc-2b05-4317-a525-3b38fc505ad1.png)
 
-2.- Ingresar N° de serie del cliente y presionar **Verificación Preguntas** o **Verificación Biometrica**, en este caso seleccionar Verificación Biometrica
+2.- Ingresar N° de serie del cliente y presionar **Verificación Preguntas** o **Verificación Biométrica**, en este caso seleccionar Verificación Biométrica
 
 ![image](https://user-images.githubusercontent.com/89033316/209858869-6b514dc7-fddb-422a-94dc-2b2ca57ee347.png)
 
@@ -22,5 +22,3 @@ Una vez realizado los pasos anteriores, el cliente ya estará enrolado y listo p
 
 
 # [VOLVER](https://github.com/eosorioMAF/CreSe/wiki/Proyecto-CreSe-(OMNIA))
-
-
