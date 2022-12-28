@@ -4,3 +4,4 @@
 ### [4. Flujo crédito **Tanner**](https://github.com/eosorioMAF/CreSe/wiki/Flujo-cr%C3%A9dito-Tanner-en-OMNIA)
 ### [5. Mi solicitud se encuentra en la etapa "**Regularizar Crédito**"](https://github.com/eosorioMAF/CreSe/wiki/Regularizar-Cr%C3%A9dito)
 ### [6. Mi solicitud se encuentra en la etapa "**Revisión de Rechazada**"](https://github.com/eosorioMAF/CreSe/wiki/Mi-solicitud-esta-en-la-etapa-%22Revisi%C3%B3n-de-Rechazada%22)
+### [7. Mi solicitud se encuentra en la etapa "**Regularizar Documentos Formalización**"](https://github.com/eosorioMAF/CreSe/wiki/Mi-solicitud-se-encuentra-en-la-etapa-%22Regularizar-documentos-Formalizaci%C3%B3n%22)
