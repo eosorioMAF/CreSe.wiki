@@ -1,4 +1,4 @@
-**## ¿Que significa que en la agenda se haya generado la etapa **Regularizar Crédito**?**
+**## ¿Que significa que en la agenda se haya generado la etapa Regularizar Crédito?**
 
 ![image](https://user-images.githubusercontent.com/89033316/209850482-7218e358-e721-448b-962c-eb6440bcf275.png)
 
