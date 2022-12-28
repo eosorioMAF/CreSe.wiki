@@ -32,9 +32,12 @@ Presionar **BUSCAR** para cargar el documento y presionar **CONFIRMAR** para car
 
 ![image](https://user-images.githubusercontent.com/89033316/209865007-a4bc0082-fd7f-45b0-9af9-760620aa06eb.png)
 
-8.- se debe indicar en que pagina inicia el documwento solicitado y en cual termina, en caso de no tener el documento, se debe dejar en blanco el campo 
+8.- se debe indicar en que página inicia el documento solicitado y en cual termina, en caso de no tener el documento, se debe dejar en blanco el campo 
 
 ![image](https://user-images.githubusercontent.com/89033316/209865101-a0d81504-d5f9-4f39-bf4e-32ac67fd4b19.png)
+
+
+# [VOLVER](https://github.com/eosorioMAF/CreSe/wiki/Proyecto-CreSe-(OMNIA))
 
 
 
