@@ -2,3 +2,4 @@
 ### [2. Flujo crédito consumo en OMNIA](https://github.com/eosorioMAF/CreSe/wiki/02_Flujo-cr%C3%A9dito-consumo-en-OMNIA)
 ### [3. Flujo crédito Amicar en OMNIA](https://github.com/eosorioMAF/CreSe/wiki/03_Flujo-cr%C3%A9dito-Amicar-en-OMNIA)
 ### [4. Flujo crédito Tanner en OMNIA](https://github.com/eosorioMAF/CreSe/wiki/04_Flujo-cr%C3%A9dito-Tanner-en-OMNIA)
+### [5. Me aparece la etapa REGULARIZAR CRÉDITO para mi solicitud ¿Qué hago?](https://github.com/eosorioMAF/CreSe/wiki/Regularizar-Cr%C3%A9dito)
