@@ -1,5 +1,5 @@
 ## **¿Que necesito previamente para realizar firma mediante Esign?**
--Enrolar al cliente en la etapa "Completar Información". Si tienes dudas con el flujo visita [el flujo](https://github.com/eosorioMAF/CreSe/wiki/Flujo-cr%C3%A9dito-automotriz-en-OMNIA)
+-Enrolar al cliente en la etapa "Completar Información". Si no sabes como enrolar al cliente, visita tienes dudas con el flujo visita [enrolamiento](https://github.com/eosorioMAF/CreSe/wiki/Enrolar-a-Cliente-para-firmar-por-Esign)
 
 
 ## **Ya tengo al cliente enrolado ¿como firmo?**
