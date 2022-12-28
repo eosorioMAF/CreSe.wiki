@@ -18,8 +18,11 @@
 
 ![image](https://user-images.githubusercontent.com/89033316/209857461-8e103ee7-8e16-4db4-bc6e-6bd6a685de25.png)
 
-Presionar botón **Firmar Documentos** se despliega la aplicación ESIGN
+4. Presionar botón **Firmar Documentos** se despliega la aplicación ESIGN
  
+5. Realizado la firma de documentos se debe presionar el botón **Ratificación de Seguros** nuevamente se desplegara la aplicación de Esign
+
+6. Seleccionar la acción **ENVIAR** y presionar botón ejecutar
 
 
 
