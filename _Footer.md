@@ -5,5 +5,5 @@
 ### [5.- Mi solicitud se encuentra en la etapa "**Regularizar Crédito**"](https://github.com/eosorioMAF/CreSe/wiki/Regularizar-Cr%C3%A9dito)
 ### [6.- Mi solicitud se encuentra en la etapa "**Revisión de Rechazada**"](https://github.com/eosorioMAF/CreSe/wiki/Mi-solicitud-esta-en-la-etapa-%22Revisi%C3%B3n-de-Rechazada%22)
 ### [7.- Mi solicitud se encuentra en la etapa "**Regularizar Documentos Formalización**"](https://github.com/eosorioMAF/CreSe/wiki/Mi-solicitud-se-encuentra-en-la-etapa-%22Regularizar-documentos-Formalizaci%C3%B3n%22)
-### [¿Cómo puedo enrolar a un cliente?](https://github.com/eosorioMAF/CreSe/wiki/Enrolar-a-Cliente-para-firmar-por-Esign)
+### [8.- ¿Cómo puedo enrolar a un cliente?](https://github.com/eosorioMAF/CreSe/wiki/Enrolar-a-Cliente-para-firmar-por-Esign)
 ### [8.- Firmar documentos por Esign (Huella Dactilar)](https://github.com/eosorioMAF/CreSe/wiki/Firmar-documentos-por-Esign-(Huella-Dactilar))
