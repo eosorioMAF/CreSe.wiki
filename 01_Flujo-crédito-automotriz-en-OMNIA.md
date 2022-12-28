@@ -4,7 +4,22 @@ El flujo Automotriz esta definido de la siguiente forma
 
 Donde:
 
-**1. Simular:** Corresponde a la creación de una nueva simulación (La simulación solo es para cliente Natural) para crear una nueva solicitud es necesario ingresar a la plataforma de OMNIA y presionar en la opción menú **"SIMULACIONES"** y presionar en **"SIMULACIÓN Y PRECALIFICACIÓN"**
+**1.-** Etapa de Simulación donde se presentan las distintas ofertas.
 
-![image](https://user-images.githubusercontent.com/89033316/209838097-93c5b2d8-72a2-4dc9-999e-54aa7cc578fa.png)
- 
+**2.- **Etapa “Completar Información” complementar con los datos del cliente, IMPORTANTE que se debe ingresar los datos correctos del usuario.
+
+**3.- **Si el motor Experian no aprueba la solicitud se va a Preaprobación manual (área de análisis).
+
+**4a .-** En etapa “Completar Documentos Originación” deben cargar los documentos relacionados al cliente (Ultima Liquidación, AFP, CI, Domicilio.
+
+**4b.-** Se generan los documentos formales que el cliente va a firmar (EN ESTA ETAPA EL CLIENTE AUN NO FIRMA).
+
+**5.-** Análisis valida la información que ustedes ingresaron. Si la información no es correcta la solicitud será devuelta a ustedes a la etapa “Regularizar”.
+
+**6.-** El cliente puede firmar los documentos, si desean firmar por Esign es necesario enrolar al cliente en la etapa “Completar Información” para enrolar es necesaria la cedula del cliente. De lo contrario se puede firmar de forma FISICA o con MOBISIGNER.
+
+**7.-** La etapa “Verificar Documentos Formalización” se genera siempre y cuando se haya finalizado las etapas correspondiente al punto N°5 y N°6. esta etapa corresponde a garantía
+
+**8.- **Etapa “Subir Factura” se debe cargar la factura, nota de crédito, etc.
+
+**9.-** Etapa “Verificar Factura e Inscripción del Vehículo” la valida el área de garantía
