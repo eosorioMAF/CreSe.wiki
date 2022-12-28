@@ -16,7 +16,8 @@
    * Marcar Check **Pagarés Firmados**
    * Ingresar Comentarios
 
-![image](https://user-images.githubusercontent.com/89033316/209857461-8e103ee7-8e16-4db4-bc6e-6bd6a685de25.png)
+![image](https://user-images.githubusercontent.com/89033316/209862934-02edc062-f0fc-41d3-a083-f5c20b766749.png)
+
 
 4. Presionar botón **Firmar Documentos** se despliega Mensaje (Color Amarillo) indicando que los documentos han sido enviados al cliente, el cliente debe ingresar a su correo electronico y firmar los documentos
  
