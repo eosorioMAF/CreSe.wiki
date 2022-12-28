@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/89033316/209850482-7218e358-e721-448b-962c-eb6440bcf275.png)
 
-Significa que análisis encontro observaciones en la etapa en la documentación adjunta en la etapa "Completar Documentos Originación" y debes adjuntar nuevamente los documentos pendientes.
+Significa que análisis encontró observaciones en la etapa en la documentación adjunta en la etapa "Completar Documentos Originación" y debes adjuntar nuevamente los documentos pendientes.
 
 ## **¿Dónde cargo los documentos pendientes?**
 **1.** ingresar a la etapa "Regularizar Crédito" desde la agenda
