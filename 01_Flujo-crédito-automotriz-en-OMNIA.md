@@ -29,4 +29,4 @@ Donde:
 **9.-** Etapa “Verificar Factura e Inscripción del Vehículo” la valida el área de garantía
 
 
-[VOLVER](https://github.com/eosorioMAF/CreSe/wiki/Proyecto-CreSe-(OMNIA))
+# [VOLVER](https://github.com/eosorioMAF/CreSe/wiki/Proyecto-CreSe-(OMNIA))
