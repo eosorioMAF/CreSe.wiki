@@ -11,16 +11,16 @@
 ![image](https://user-images.githubusercontent.com/89033316/209857150-3f788e5b-c5fe-499b-a853-b9a7205935f3.png)
 
 3. En la sección "Firma de Documentos":
-   * Forma Firma Documentos: se debe seleccionar ESIGN
+   * Forma Firma Documentos: se debe seleccionar MOBISIGNER
    * Marcar Check **Documentos Firmados**
    * Marcar Check **Pagarés Firmados**
    * Ingresar Comentarios
 
 ![image](https://user-images.githubusercontent.com/89033316/209857461-8e103ee7-8e16-4db4-bc6e-6bd6a685de25.png)
 
-4. Presionar botón **Firmar Documentos** se despliega la aplicación ESIGN
+4. Presionar botón **Firmar Documentos** se despliega Mensaje (Color Amarillo) indicando que los documentos han sido enviados al cliente, el cliente debe ingresar a su correo electronico y firmar los documentos
  
-5. Realizado la firma de documentos se debe presionar el botón **Ratificación de Seguros** nuevamente se desplegara la aplicación de Esign
+5. Realizado la firma de documentos se debe presionar el botón **Ratificación de Seguros** para enviar al correo del cliente los seguros a firmar
 
 6. Seleccionar la acción **ENVIAR** y presionar botón ejecutar
 
