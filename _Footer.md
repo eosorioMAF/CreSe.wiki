@@ -12,3 +12,4 @@
 ### [12.- Consultar en que estado se encuentra mi solicitud](https://github.com/eosorioMAF/CreSe/wiki/Consultar-en-que-estado-se-encuentra-una-solicitud)
 ### [13.- Manuales Flujos OMNIA](https://github.com/eosorioMAF/CreSe/wiki/Manuales-plataforma-OMNIA)
 ### [14.- Consulta de Documentos en ALFRESCO](https://github.com/eosorioMAF/CreSe/wiki/Consulta-ALFRESCO)
+### [15.- Reasignar una Solicitud en OMNIA](https://github.com/eosorioMAF/CreSe/wiki/Reasignar-una-Solicitud-en-OMNIA)
