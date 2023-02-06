@@ -14,6 +14,9 @@
 
 ![image](https://user-images.githubusercontent.com/89033316/216990982-680939a8-7b22-4b83-a113-f8b9367afbb7.png)
 
+**3.-** Seleccionar opción **Solicitudes de Crédito**
+![image](https://user-images.githubusercontent.com/89033316/216991532-566ccb44-273e-4209-94b8-c2f65ef77504.png)
+
 
 
 
