@@ -12,6 +12,9 @@
 **[Mi solicitud se encuentra en la etapa "**Revisión de Rechazada**"](https://github.com/eosorioMAF/CreSe/wiki/Mi-solicitud-esta-en-la-etapa-
 %22Revisi%C3%B3n-de-Rechazada%22)**
 
+**[Mi solicitud se encuentra en la etapa "**Revisión de Rechazada**"](https://github.com/eosorioMAF/CreSe/wiki/Mi-solicitud-esta-en-la-etapa-
+%22Revisi%C3%B3n-de-Rechazada%22)**
+
 **[Mi solicitud se encuentra en la etapa "**Regularizar Documentos Formalización**"](https://github.com/eosorioMAF/CreSe/wiki/Mi-solicitud-se-encuentra-en-la-etapa-%22Regularizar-documentos-Formalizaci%C3%B3n%22)**
 
 **[¿Cómo puedo enrolar a un cliente?](https://github.com/eosorioMAF/CreSe/wiki/Enrolar-a-Cliente-para-firmar-por-Esign)**
