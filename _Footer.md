@@ -1,3 +1,5 @@
+
+***
 **OMNIA**
 
 > > ### **[Flujo crédito **automotriz**](https://github.com/eosorioMAF/CreSe/wiki/1.--Flujo-cr%C3%A9dito-automotriz-en-OMNIA)**
