@@ -23,8 +23,13 @@
 **5.-** Al ingresar a la carpeta del rut se desplegaran todos los documentos con un código numérico como se aprecia en la siguiente imagen
 ![image](https://user-images.githubusercontent.com/89033316/216992999-a2402b41-0a6b-4c6e-8771-7f961f3e9447.png)
 
-***NOTA*** para saber que documento corresponde a que solicitud se debe ejecutar la siguiente QUERY. **(BD PENDIENTE)**
+***NOTA*** para saber que documento corresponde a que solicitud se debe ejecutar la siguiente QUERY en donde, AND d.reference_value LIKE '%000028556'; corresponde al numero de documento. **(BD PENDIENTE)**
 
+**SELECT d.document_type_id, d.description, s.*, d.filename
+FROM eappfisa.tdmm_document d , eappfisa.tdmm_sign_document s
+WHERE d.document_id = s.document_id
+--AND sign_result = '00000000000000002265_121241102-63805600831051906';
+AND d.reference_value LIKE '%000028556';**
 
 
 
