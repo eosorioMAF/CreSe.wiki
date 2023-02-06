@@ -19,7 +19,12 @@
 
 **4.-** Al seleccionar la opción **Solicitudes de Crédito** se despliega todas las solicitudes generadas por rut. En este caso se ejemplificará con el rut **17.982.192-3** Buscamos la carpeta con el rut a consultar.
 ![image](https://user-images.githubusercontent.com/89033316/216992138-3f297c97-5368-4150-8b07-aa5c2615c7d8.png)
- 
+
+**5.-** Al ingresar a la carpeta del rut se desplegaran todos los documentos con un código numérico como se aprecia en la siguiente imagen
+![image](https://user-images.githubusercontent.com/89033316/216992999-a2402b41-0a6b-4c6e-8771-7f961f3e9447.png)
+
+***NOTA*** para saber que documento corresponde a que solicitud se debe ejecutar la siguiente QUERY. **(BD PENDIENTE)**
+
 
 
 
