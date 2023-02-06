@@ -1,6 +1,4 @@
-
 ### OMNIA
-
 ### **[Flujo crédito **automotriz**](https://github.com/eosorioMAF/CreSe/wiki/1.--Flujo-cr%C3%A9dito-automotriz-en-OMNIA)**
 ### **[Flujo crédito **consumo** (PENDIENTE)](https://github.com/eosorioMAF/CreSe/wiki/2.--Flujo-cr%C3%A9dito-consumo-en-OMNIA)**
 ### **[Flujo crédito **Amicar** (PENDIENTE)](https://github.com/eosorioMAF/CreSe/wiki/Flujo-cr%C3%A9dito-Amicar-en-OMNIA)**
@@ -13,31 +11,26 @@
 
 
 
-**FIRMAR DOCUMENTOS Esign**
-
+### FIRMAR DOCUMENTOS Esign
 ### **[Firmar documentos por Esign (Huella Dactilar)](https://github.com/eosorioMAF/CreSe/wiki/9.--Firmar-documentos-por-Esign-(Huella-Dactilar))**
 
 
 
-**FIRMAR DOCUMENTOS MOBISIGNER**
-
+### FIRMAR DOCUMENTOS MOBISIGNER
 ### **[Firmar documentos por MOBISIGNER (Correo Electrónico)](https://github.com/eosorioMAF/CreSe/wiki/10.--Firmar-documentos-por-Mobisigner-(Correo-Electr%C3%B3nico))**
 
 
 
-**FIRMAR DOCUMENTOS FISICAMENTE**
-
+### FIRMAR DOCUMENTOS FISICAMENTE
 ### **[Firmar documentos de forma Física](https://github.com/eosorioMAF/CreSe/wiki/11.---Firmar-Documentos-de-Forma-F%C3%8DSICA)**
 ### **[Consultar en que estado se encuentra mi solicitud](https://github.com/eosorioMAF/CreSe/wiki/Consultar-en-que-estado-se-encuentra-una-solicitud)**
 
 
 
-**MANUALES**
-
+### MANUALES
 ### **[Manuales Flujos OMNIA](https://github.com/eosorioMAF/CreSe/wiki/Manuales-plataforma-OMNIA)**
 
 
 
-**ALFRESCO**
-
+### ALFRESCO
 ### **[Consulta de Documentos en ALFRESCO](https://github.com/eosorioMAF/CreSe/wiki/Consulta-ALFRESCO)**
