@@ -10,7 +10,10 @@
 
 ![image](https://user-images.githubusercontent.com/89033316/216990412-572f1c37-c00a-4710-a139-b41ecf290a86.png)
 
-**2.-** 
+**2.-** Seleccionar opción **Mis Ficheros**
+
+![image](https://user-images.githubusercontent.com/89033316/216990982-680939a8-7b22-4b83-a113-f8b9367afbb7.png)
+
 
 
 
