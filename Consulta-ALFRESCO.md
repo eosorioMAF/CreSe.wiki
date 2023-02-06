@@ -17,6 +17,9 @@
 **3.-** Seleccionar opción **Solicitudes de Crédito**
 ![image](https://user-images.githubusercontent.com/89033316/216991532-566ccb44-273e-4209-94b8-c2f65ef77504.png)
 
+**4.-** Al seleccionar la opción **Solicitudes de Crédito** se despliega todas las solicitudes generadas por rut. En este caso se ejemplificará con el rut **17.982.192-3** Buscamos la carpeta con el rut a consultar.
+![image](https://user-images.githubusercontent.com/89033316/216992138-3f297c97-5368-4150-8b07-aa5c2615c7d8.png)
+ 
 
 
 
