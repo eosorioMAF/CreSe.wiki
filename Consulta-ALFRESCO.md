@@ -6,7 +6,11 @@
 **NOTA** Se debe estar conectado a la VPN
 
 
+**1.-** Ingresar con usuario y contraseña al adminustrador ALFRESCO
 
+![image](https://user-images.githubusercontent.com/89033316/216990412-572f1c37-c00a-4710-a139-b41ecf290a86.png)
+
+**2.-** 
 
 
 
