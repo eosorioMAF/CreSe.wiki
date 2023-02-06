@@ -37,6 +37,15 @@ AND d.reference_value LIKE '%000028556';**
 **7.-** Al ingresar se puede obtener el documento y descargar.
 ![image](https://user-images.githubusercontent.com/89033316/216993993-802506db-9189-455f-b0db-5e5e03c7d569.png)
 
+**8.-** Para descargar se debe presionar en el botón descargar.
+![image](https://user-images.githubusercontent.com/89033316/216994544-d49a4365-144c-4070-9709-1d3dc426f220.png)
+
+![image](https://user-images.githubusercontent.com/89033316/216994643-e20990a6-4576-4364-a545-5ee3461de699.png)
+
+
+
+
+
 
 
 
