@@ -1,6 +1,6 @@
-### OMNIA
-### **[Flujo crédito **automotriz**](https://github.com/eosorioMAF/CreSe/wiki/1.--Flujo-cr%C3%A9dito-automotriz-en-OMNIA)**
-### **[Flujo crédito **consumo** (PENDIENTE)](https://github.com/eosorioMAF/CreSe/wiki/2.--Flujo-cr%C3%A9dito-consumo-en-OMNIA)**
+# OMNIA
+ **[Flujo crédito **automotriz**](https://github.com/eosorioMAF/CreSe/wiki/1.--Flujo-cr%C3%A9dito-automotriz-en-OMNIA)**
+## **[Flujo crédito **consumo** (PENDIENTE)](https://github.com/eosorioMAF/CreSe/wiki/2.--Flujo-cr%C3%A9dito-consumo-en-OMNIA)**
 ### **[Flujo crédito **Amicar** (PENDIENTE)](https://github.com/eosorioMAF/CreSe/wiki/Flujo-cr%C3%A9dito-Amicar-en-OMNIA)**
 ### **[Flujo crédito **Tanner** (PENDIENTE)](https://github.com/eosorioMAF/CreSe/wiki/Flujo-cr%C3%A9dito-Tanner-en-OMNIA)**
 ### **[Mi solicitud se encuentra en la etapa "**Regularizar Crédito**"](https://github.com/eosorioMAF/CreSe/wiki/Regularizar-Cr%C3%A9dito)**
