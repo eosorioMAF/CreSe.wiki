@@ -31,6 +31,12 @@ WHERE d.document_id = s.document_id
 --AND sign_result = '00000000000000002265_121241102-63805600831051906';
 AND d.reference_value LIKE '%000028556';**
 
+**6.-** Al ingresar en el código, en este caso 24572, se puede obtener el documento **Comunicación de Crédito APROBADO-VALIDADO**
+![image](https://user-images.githubusercontent.com/89033316/216993862-25c7f5d2-b6dd-4a9b-a077-bc1da7f1d7f0.png)
+
+**7.-** Al ingresar se puede obtener el documento y descargar.
+![image](https://user-images.githubusercontent.com/89033316/216993993-802506db-9189-455f-b0db-5e5e03c7d569.png)
+
 
 
 
